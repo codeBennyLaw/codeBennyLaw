@@ -215,8 +215,8 @@
     <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#FFD43B" font-family="sans-serif">Py</text><animate attributeName="opacity" values="0.9;1;0.9" dur="4.2s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="65s" repeatCount="indefinite" begin="-40.625s" rotate="auto" path="M860,200 A380,80 0 1,1 100,200 A380,80 0 1,1 860,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#1572B6" opacity="0.9"/>
     <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">Css</text><animate attributeName="opacity" values="0.9;1;0.9" dur="4.5s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="65s" repeatCount="indefinite" begin="-48.75s" rotate="auto" path="M860,200 A380,80 0 1,1 100,200 A380,80 0 1,1 860,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#E34F26" opacity="0.9"/>
     <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">H5</text><animate attributeName="opacity" values="0.9;1;0.9" dur="4.8s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="65s" repeatCount="indefinite" begin="-56.875s" rotate="auto" path="M860,200 A380,80 0 1,1 100,200 A380,80 0 1,1 860,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#666" opacity="0.9"/>
-    <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">Vi</text><animate attributeName="opacity" values="0.9;1;0.9" dur="5.1s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="40s" repeatCount="indefinite" begin="0s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#666" opacity="0.9"/>
-    <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">Po</text><animate attributeName="opacity" values="0.9;1;0.9" dur="3.5s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="40s" repeatCount="indefinite" begin="-13.333s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#555555" opacity="0.9"/>
+    <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">Po</text><animate attributeName="opacity" values="0.9;1;0.9" dur="5.1s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="40s" repeatCount="indefinite" begin="0s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#666" opacity="0.9"/>
+    <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">Vi</text><animate attributeName="opacity" values="0.9;1;0.9" dur="3.5s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="40s" repeatCount="indefinite" begin="-13.333s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#555555" opacity="0.9"/>
     <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">C</text><animate attributeName="opacity" values="0.9;1;0.9" dur="3.9s" repeatCount="indefinite"/></g><g filter="url(#a_glow-s)"><animateMotion dur="40s" repeatCount="indefinite" begin="-26.667s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><rect x="-13" y="-13" width="26" height="26" rx="2.99" fill="#666" opacity="0.9"/>
     <text x="0" y="5" text-anchor="middle" font-size="11" font-weight="bold" fill="#fff" font-family="sans-serif">Ba</text><animate attributeName="opacity" values="0.9;1;0.9" dur="4.3s" repeatCount="indefinite"/></g><g><animateMotion dur="18s" repeatCount="indefinite" begin="0s" rotate="auto" path="M860,200 A380,80 0 1,1 100,200 A380,80 0 1,1 860,200"/><circle r="1.5" fill="#FF69B4" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.0s" repeatCount="indefinite"/></circle></g><g><animateMotion dur="21s" repeatCount="indefinite" begin="-3s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><circle r="2" fill="#00D4FF" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.3s" repeatCount="indefinite"/></circle></g><g><animateMotion dur="24s" repeatCount="indefinite" begin="-6s" rotate="auto" path="M900,200 A420,90 0 1,1 60,200 A420,90 0 1,1 900,200"/><circle r="2.5" fill="#D4A5FF" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></circle></g><g><animateMotion dur="27s" repeatCount="indefinite" begin="-9s" rotate="auto" path="M860,200 A380,80 0 1,1 100,200 A380,80 0 1,1 860,200"/><circle r="1.5" fill="#FF69B4" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.9s" repeatCount="indefinite"/></circle></g><g><animateMotion dur="30s" repeatCount="indefinite" begin="-12s" rotate="auto" path="M720,200 A240,50 0 1,0 240,200 A240,50 0 1,0 720,200"/><circle r="2" fill="#00D4FF" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/></circle></g><g><animateMotion dur="33s" repeatCount="indefinite" begin="-15s" rotate="auto" path="M900,200 A420,90 0 1,1 60,200 A420,90 0 1,1 900,200"/><circle r="2.5" fill="#D4A5FF" opacity="0.5"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/></circle></g><!-- Label --><text x="480" y="390" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" fill="#FF69B4" opacity="0.4" letter-spacing="6">TECH ARSENAL<animate attributeName="opacity" values="0.4;0.7;0.4" dur="4s" repeatCount="indefinite"/></text>
 </g>
@@ -230,64 +230,64 @@
 <text x="930" y="32" text-anchor="end" font-family="'Courier New', monospace" font-size="10" fill="#D4A5FF" opacity="0.3">16 repos</text>
 <rect x="32" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(36,48)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">AdsBanner</text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-23</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">重复造轮子...</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">WyuTimetable</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-24</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">五邑大学专用课表软件</text>
 <circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Kotlin</text>
 </g><rect x="248" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(252,48)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">AndroidLab</text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-18</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">AdsBanner</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-23</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">重复造轮子...</text>
 <circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Kotlin</text>
 </g><rect x="464" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(468,48)" clip-path="url(#cardTextClip)">
+<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">AndroidLab</text>
+<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-18</text>
+<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
+<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">Kotlin</text>
+</g><rect x="680" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(684,48)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">BillSystem</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-10</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">C#</text>
-</g><rect x="680" y="46" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(684,48)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">C#</text>
+</g><rect x="32" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(36,106)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">RAM_Optimizer</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-05</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">Visual Basic .NET</text>
-</g><rect x="32" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(36,106)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Visual Basic .NET</text>
+</g><rect x="248" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(252,106)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">FriendCode</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-11-03</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">一个基于 Node.js 的音游好友码收集与...</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">JavaScript</text>
-</g><rect x="248" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(252,106)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">JavaScript</text>
+</g><rect x="464" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(468,106)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">NFCTools</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-28</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">自制NFC工具箱</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Kotlin</text>
-</g><rect x="464" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(468,106)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Kotlin</text>
+</g><rect x="680" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(684,106)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">PaceBeat</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-10-23</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">因为傻福荣耀运动健康180步频给到190的节...</text>
-<circle cx="4" cy="40" r="3" fill="#FF69B4" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#FF69B4" opacity="0.5">Java</text>
-</g><rect x="680" y="104" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(684,106)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">Java</text>
+</g><rect x="32" y="162" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(36,164)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">nowcoderPuzzle</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-02-02</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#D4A5FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#D4A5FF" opacity="0.5">JavaScript</text>
-</g><rect x="32" y="162" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(36,164)" clip-path="url(#cardTextClip)">
+<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">JavaScript</text>
+</g><rect x="248" y="162" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
+<g transform="translate(252,164)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">PhotoWall</text>
 <text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2023-02-18</text>
 <text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">No description</text>
-<circle cx="4" cy="40" r="3" fill="#00D4FF" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00D4FF" opacity="0.5">CSS</text>
-</g><rect x="248" y="162" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
-<g transform="translate(252,164)" clip-path="url(#cardTextClip)">
-<text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">WyuTimetable <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
-<text x="186" y="16" text-anchor="end" font-family="sans-serif" font-size="9" fill="#8892b0" opacity="0.35">2026-12-24</text>
-<text x="4" y="32" font-family="sans-serif" font-size="10" fill="#8892b0" opacity="0.5">五邑大学专用课表软件</text>
-<circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">Kotlin</text>
+<circle cx="4" cy="40" r="3" fill="#00ff88" opacity="0.6"/><text x="12" y="44" font-family="sans-serif" font-size="9" fill="#00ff88" opacity="0.5">CSS</text>
 </g><rect x="464" y="162" width="200" height="52" rx="6" fill="white" opacity="0.02" stroke="#FF69B4" stroke-width="0.3" stroke-opacity="0.08"/>
 <g transform="translate(468,164)" clip-path="url(#cardTextClip)">
 <text x="4" y="16" font-family="'Courier New', monospace" font-size="12" font-weight="bold" fill="#FF69B4" opacity="0.85">AgentSkills <tspan fill="#FF69B4" font-size="9" opacity="0.6">Private</tspan></text>
@@ -330,7 +330,7 @@
 <g>
 <rect x="40" y="372" width="270" height="85" rx="8" fill="white" opacity="0.03" stroke="#FF69B4" stroke-width="0.5" stroke-opacity="0.15"/>
 <text x="60" y="399" font-family="'Courier New', monospace" font-size="11" fill="#FF69B4" opacity="0.5" letter-spacing="3">CONTRIBUTIONS</text>
-<text x="60" y="435" font-family="'Courier New', monospace" font-size="42" font-weight="bold" fill="#FF69B4" filter="url(#p_g1)">2,704<animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite"/></text>
+<text x="60" y="435" font-family="'Courier New', monospace" font-size="42" font-weight="bold" fill="#FF69B4" filter="url(#p_g1)">2,705<animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite"/></text>
 <rect x="60" y="445" width="0" height="3" rx="1.5" fill="url(#p_bar1)"><animate attributeName="width" from="0" to="165" dur="1.5s" fill="freeze" begin="0.3s"/></rect>
 <rect x="60" y="445" width="165" height="3" rx="1.5" fill="url(#p_bar1)" opacity="0.1"/>
 </g>
@@ -350,14 +350,14 @@
 </g>
 <line x1="50" y1="477" x2="910" y2="477" stroke="#FF69B4" stroke-width="0.5" opacity="0.1"/>
 <text x="50" y="512" font-family="'Courier New', monospace" font-size="13" fill="#FF69B4" opacity="0.6">Kotlin</text>
-<rect x="155" y="502" width="0" height="10" rx="5" fill="url(#bar1)" opacity="0.8"><animate attributeName="width" from="0" to="360" dur="1.2s" fill="freeze" begin="0.8s"/></rect>
-<text x="525" y="512" font-family="'Courier New', monospace" font-size="13" fill="#FF69B4" opacity="0.4">60%</text><text x="50" y="542" font-family="'Courier New', monospace" font-size="13" fill="#D4A5FF" opacity="0.6">C#</text>
-<rect x="155" y="532" width="0" height="10" rx="5" fill="url(#bar2)" opacity="0.8"><animate attributeName="width" from="0" to="132" dur="1.2s" fill="freeze" begin="1.0s"/></rect>
-<text x="297" y="542" font-family="'Courier New', monospace" font-size="13" fill="#D4A5FF" opacity="0.4">22%</text><text x="50" y="572" font-family="'Courier New', monospace" font-size="13" fill="#00D4FF" opacity="0.6">JavaScript</text>
-<rect x="155" y="562" width="0" height="10" rx="5" fill="url(#bar3)" opacity="0.8"><animate attributeName="width" from="0" to="54" dur="1.2s" fill="freeze" begin="1.2s"/></rect>
-<text x="219" y="572" font-family="'Courier New', monospace" font-size="13" fill="#00D4FF" opacity="0.4">9%</text><text x="50" y="602" font-family="'Courier New', monospace" font-size="13" fill="#9B59B6" opacity="0.6">Java</text>
-<rect x="155" y="592" width="0" height="10" rx="5" fill="url(#bar3)" opacity="0.8"><animate attributeName="width" from="0" to="54" dur="1.2s" fill="freeze" begin="1.4s"/></rect>
-<text x="219" y="602" font-family="'Courier New', monospace" font-size="13" fill="#9B59B6" opacity="0.4">9%</text>
+<rect x="155" y="502" width="0" height="10" rx="5" fill="url(#bar1)" opacity="0.8"><animate attributeName="width" from="0" to="486" dur="1.2s" fill="freeze" begin="0.8s"/></rect>
+<text x="651" y="512" font-family="'Courier New', monospace" font-size="13" fill="#FF69B4" opacity="0.4">81%</text><text x="50" y="542" font-family="'Courier New', monospace" font-size="13" fill="#D4A5FF" opacity="0.6">C#</text>
+<rect x="155" y="532" width="0" height="10" rx="5" fill="url(#bar2)" opacity="0.8"><animate attributeName="width" from="0" to="60" dur="1.2s" fill="freeze" begin="1.0s"/></rect>
+<text x="225" y="542" font-family="'Courier New', monospace" font-size="13" fill="#D4A5FF" opacity="0.4">10%</text><text x="50" y="572" font-family="'Courier New', monospace" font-size="13" fill="#00D4FF" opacity="0.6">JavaScript</text>
+<rect x="155" y="562" width="0" height="10" rx="5" fill="url(#bar3)" opacity="0.8"><animate attributeName="width" from="0" to="24" dur="1.2s" fill="freeze" begin="1.2s"/></rect>
+<text x="189" y="572" font-family="'Courier New', monospace" font-size="13" fill="#00D4FF" opacity="0.4">4%</text><text x="50" y="602" font-family="'Courier New', monospace" font-size="13" fill="#9B59B6" opacity="0.6">Java</text>
+<rect x="155" y="592" width="0" height="10" rx="5" fill="url(#bar3)" opacity="0.8"><animate attributeName="width" from="0" to="30" dur="1.2s" fill="freeze" begin="1.4s"/></rect>
+<text x="195" y="602" font-family="'Courier New', monospace" font-size="13" fill="#9B59B6" opacity="0.4">5%</text>
 <g transform="translate(870, 537)">
 <circle cx="0" cy="0" r="36" fill="none" stroke="#FF69B4" stroke-width="2" opacity="0.1" stroke-dasharray="226.2" stroke-dashoffset="0"/>
 <circle cx="0" cy="0" r="36" fill="none" stroke="#FF69B4" stroke-width="2" opacity="0.7" stroke-dasharray="226.2" stroke-dashoffset="226.2" stroke-linecap="round" transform="rotate(-90)"><animate attributeName="stroke-dashoffset" from="226.2" to="0.0" dur="1.5s" fill="freeze" begin="0.5s"/></circle>
